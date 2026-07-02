@@ -1,0 +1,16 @@
+{
+  "name": "ram-os-physical-layer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RAM OS // Physical Layer - check-in diario sincronizado con Google Sheets",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "googleapis": "^144.0.0"
+  },
+  "devDependencies": {
+    "vercel": "^37.0.0"
+  }
+}

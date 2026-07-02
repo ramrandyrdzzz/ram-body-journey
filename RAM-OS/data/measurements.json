@@ -1,0 +1,22 @@
+{
+  "medidas_corporales": {
+    "fecha": "2026-07-01T22:30:59-06:00",
+    "unidad_peso": "kg",
+    "unidad_medidas": "cm",
+    "peso": 84.95,
+    "cuello": 39,
+    "hombros_circunferencia": 115,
+    "pecho": 89,
+    "cintura_ombligo": 93.5,
+    "cintura_minima": 88,
+    "cadera": 109,
+    "brazo_derecho_relajado": 35,
+    "brazo_derecho_contraido": 36.5,
+    "muslo_derecho": {
+      "valor": 61,
+      "punto_medicion": ""
+    },
+    "pantorrilla_derecha": 38,
+    "notas": ""
+  }
+}

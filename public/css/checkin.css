@@ -1,0 +1,7 @@
+#checkin-form h2 {
+  margin-bottom: var(--space-4);
+}
+
+#checkin-form .field:last-of-type {
+  margin-bottom: var(--space-4);
+}

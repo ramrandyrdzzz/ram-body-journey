@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Ram's Body Journey — Check-in</title>
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/checkin.css" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <h1>Ram's Body Journey</h1>
+      <nav class="app-nav">
+        <a href="/index.html" class="active">Check-in</a>
+        <a href="/dashboard.html">Dashboard</a>
+      </nav>
+    </header>
+
+    <div id="banner-slot"></div>
+
+    <form id="checkin-form" class="card" novalidate>
+      <h2>Check-in de hoy</h2>
+
+      <div class="field">
+        <label for="fecha">Fecha</label>
+        <input type="text" id="fecha" name="fecha" inputmode="numeric" pattern="\d{4}-\d{2}-\d{2}" required />
+      </div>
+
+      <div class="field">
+        <label for="peso_kg">Peso (kg)</label>
+        <input type="number" id="peso_kg" name="peso_kg" step="0.05" min="0" max="300" placeholder="84.9" />
+      </div>
+
+      <div class="field checkbox-field">
+        <input type="checkbox" id="proteina_ok" name="proteina_ok" />
+        <label for="proteina_ok">Cumplí proteína hoy</label>
+      </div>
+
+      <div class="field">
+        <label for="dolor_rodilla">Dolor de rodilla (0 = nada, 10 = máximo)</label>
+        <input type="number" id="dolor_rodilla" name="dolor_rodilla" min="0" max="10" step="1" required value="0" />
+      </div>
+
+      <div class="field checkbox-field">
+        <input type="checkbox" id="bandera_roja_rodilla" name="bandera_roja_rodilla" />
+        <label for="bandera_roja_rodilla">⚠ Síntomas de alerta hoy (cojera, inflamación, bloqueo, inestabilidad o dolor nocturno)</label>
+      </div>
+
+      <div class="field">
+        <label for="minutos_movimiento">Minutos de movimiento</label>
+        <input type="number" id="minutos_movimiento" name="minutos_movimiento" min="0" step="1" required value="0" />
+        <p class="hint">El día mínimo viable requiere al menos 10 minutos.</p>
+      </div>
+
+      <div class="field">
+        <label for="pasos">Pasos</label>
+        <input type="number" id="pasos" name="pasos" min="0" step="1" placeholder="8000" />
+      </div>
+
+      <div class="field">
+        <label for="hora_dormir">Hora a la que te dormiste</label>
+        <input type="time" id="hora_dormir" name="hora_dormir" />
+      </div>
+
+      <div class="field">
+        <label for="notas">Notas (opcional)</label>
+        <textarea id="notas" name="notas" rows="2"></textarea>
+      </div>
+
+      <button type="submit" class="primary" id="submit-btn">Guardar check-in</button>
+    </form>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script type="module" src="/js/checkin.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Ram's Body Journey — Dashboard</title>
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/dashboard.css" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <h1>Ram's Body Journey</h1>
+      <nav class="app-nav">
+        <a href="/index.html">Check-in</a>
+        <a href="/dashboard.html" class="active">Dashboard</a>
+      </nav>
+    </header>
+
+    <div id="banner-slot"></div>
+
+    <div class="stat-row" id="stat-row">
+      <div class="stat-tile accent">
+        <span class="value" id="stat-racha">—</span>
+        <span class="label">Racha actual</span>
+      </div>
+      <div class="stat-tile">
+        <span class="value" id="stat-mejor-racha">—</span>
+        <span class="label">Mejor racha</span>
+      </div>
+      <div class="stat-tile">
+        <span class="value" id="stat-dias-vivos">—</span>
+        <span class="label">Días vivos totales</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Últimos valores</h2>
+      <dl class="latest-grid" id="latest-grid">
+        <div class="empty-state">Sin registros todavía.</div>
+      </dl>
+    </div>
+
+    <div class="card chart-card">
+      <h2>Peso (30 días)</h2>
+      <canvas id="chart-peso" role="img" aria-label="Tendencia de peso en los últimos 30 días"></canvas>
+    </div>
+
+    <div class="card chart-card">
+      <h2>Pasos (30 días)</h2>
+      <canvas id="chart-pasos" role="img" aria-label="Pasos diarios en los últimos 30 días"></canvas>
+    </div>
+
+    <div class="card chart-card">
+      <h2>Dolor de rodilla (30 días)</h2>
+      <canvas id="chart-dolor" role="img" aria-label="Dolor de rodilla en los últimos 30 días, con umbral de alerta en 5"></canvas>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script type="module" src="/js/dashboard.js"></script>
+</body>
+</html>
