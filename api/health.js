@@ -1,5 +1,5 @@
-import { getSheets, getSheetId } from './_lib/sheets-client.js';
-import { SHEET_TAB_NAME } from './_lib/constants.js';
+import { getSheets, getSheetId } from '../lib/sheets-client.js';
+import { SHEET_TAB_NAME } from '../lib/constants.js';
 
 export default async function handler(req, res) {
   const envCheck = {

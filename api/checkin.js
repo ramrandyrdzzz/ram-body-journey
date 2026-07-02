@@ -1,8 +1,8 @@
-import { getSheets, getSheetId } from './_lib/sheets-client.js';
-import { DATA_RANGE, SHEET_TAB_NAME, COL, READ_CACHE_TTL_MS, KNEE_PAIN_WARNING_THRESHOLD } from './_lib/constants.js';
-import { validateCheckinPayload, ValidationError } from './_lib/validate.js';
-import { rowArrayToObject, objectToRowArray, durmioAntesMedianoche } from './_lib/rows.js';
-import { computeStreak, isDiaMinimoViable } from './_lib/streak.js';
+import { getSheets, getSheetId } from '../lib/sheets-client.js';
+import { DATA_RANGE, SHEET_TAB_NAME, COL, READ_CACHE_TTL_MS, KNEE_PAIN_WARNING_THRESHOLD } from '../lib/constants.js';
+import { validateCheckinPayload, ValidationError } from '../lib/validate.js';
+import { rowArrayToObject, objectToRowArray, durmioAntesMedianoche } from '../lib/rows.js';
+import { computeStreak, isDiaMinimoViable } from '../lib/streak.js';
 
 let readCache = { data: null, ts: 0 };
 
